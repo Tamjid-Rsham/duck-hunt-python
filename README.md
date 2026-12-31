@@ -102,6 +102,31 @@ python3 -m pip install pygame
 python3 shooting_game.py
 ```
 
+
+### Using a Virtual Environment
+
+1. Create a virtual environment:
+```bash
+python3 -m venv .venv
+```
+
+2. Activate the virtual environment on Linux/macOS:
+```bash
+source .venv/bin/activate
+```
+
+3. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the game:
+```bash
+python3 shooting_game.py
+```
+
+**Requirements:** Python 3 and Pygame 2.6.1.
+
 ## Project Structure
 
 ```text
